@@ -1,0 +1,1 @@
+This is a collection of observed behaviors regarding the Mailjet API:
