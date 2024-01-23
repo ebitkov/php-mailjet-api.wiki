@@ -1,0 +1,1 @@
+- `UnsubscribedAt` returns an empty string, if `IsUnsubscribed` is false
